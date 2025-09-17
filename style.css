@@ -1,0 +1,73 @@
+body {
+  background-color: yellowgreen;
+}
+
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+}
+.text-field {
+  height: 5rem;
+  width: 40rem;
+  border: solid 0.1rem;
+  margin: 1.5rem;
+  font-size: x-large;
+  font-weight: bold;
+  padding: 1rem;
+}
+.div {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  margin: 1.5rem;
+  background-color: #202124;
+  padding: 1rem;
+}
+.text-area {
+  margin: 1.5rem;
+  font-size: large;
+  font-weight: bold;
+}
+
+.raw1,
+.raw2,
+.raw3,
+.raw4,
+.raw5 {
+  display: flex;
+}
+div[id] {
+  height: 3rem;
+  width: 3rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.5rem;
+  background-color: #3e5760;
+  color: white;
+  border-radius: 0.1rem;
+}
+
+div > .backtik {
+  width: 1.5rem;
+}
+
+#Shift {
+  width: 7rem;
+}
+
+#CapsLock,
+#Enter {
+  width: 5rem;
+}
+#Backspace {
+  width: 4.5rem;
+}
+
+div > .space {
+  width: 27rem;
+}
